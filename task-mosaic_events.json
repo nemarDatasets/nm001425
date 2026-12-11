@@ -1,0 +1,75 @@
+{
+  "onset": {
+    "Description": "Trial delay onset relative to recording start",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Total trial duration covering delay, go, and return epochs",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Normalized instructed movement cue condition",
+    "Levels": {
+      "head_turn_down": "Instructed movement cue: HEAD - Turn Down",
+      "right_wrist_down": "Instructed movement cue: RIGHT WRIST - Down",
+      "right_ankle_left": "Instructed movement cue: RIGHT ANKLE - Left",
+      "left_ankle_up": "Instructed movement cue: LEFT ANKLE - Up",
+      "tongue_out": "Instructed movement cue: TONGUE - Out",
+      "right_arm_raise_left": "Instructed movement cue: RIGHT ARM - Raise Left",
+      "right_wrist_left": "Instructed movement cue: RIGHT WRIST - Left",
+      "speak_ban": "Instructed movement cue: SPEAK - \"Ban\"",
+      "left_leg_raise_right": "Instructed movement cue: LEFT LEG - Raise Right",
+      "left_toes_open": "Instructed movement cue: LEFT TOES - Open",
+      "head_turn_right": "Instructed movement cue: HEAD - Turn Right",
+      "right_leg_raise_left": "Instructed movement cue: RIGHT LEG - Raise Left",
+      "left_wrist_up": "Instructed movement cue: LEFT WRIST - Up",
+      "right_hand_open": "Instructed movement cue: RIGHT HAND - Open",
+      "left_ankle_down": "Instructed movement cue: LEFT ANKLE - Down",
+      "left_ankle_right": "Instructed movement cue: LEFT ANKLE - Right",
+      "head_turn_up": "Instructed movement cue: HEAD - Turn Up",
+      "lips_pucker": "Instructed movement cue: LIPS - Pucker",
+      "right_wrist_right": "Instructed movement cue: RIGHT WRIST - Right",
+      "left_wrist_down": "Instructed movement cue: LEFT WRIST - Down",
+      "left_arm_raise_right": "Instructed movement cue: LEFT ARM - Raise Right",
+      "eyebrows_raise": "Instructed movement cue: EYEBROWS - Raise",
+      "do_nothing": "Instructed movement cue: Do Nothing",
+      "right_wrist_up": "Instructed movement cue: RIGHT WRIST - Up",
+      "left_ankle_left": "Instructed movement cue: LEFT ANKLE - Left",
+      "speak_can": "Instructed movement cue: SPEAK - \"Can\"",
+      "right_hand_close": "Instructed movement cue: RIGHT HAND - Close",
+      "right_ankle_down": "Instructed movement cue: RIGHT ANKLE - Down",
+      "left_wrist_left": "Instructed movement cue: LEFT WRIST - Left",
+      "left_leg_raise_left": "Instructed movement cue: LEFT LEG - Raise Left",
+      "left_wrist_right": "Instructed movement cue: LEFT WRIST - Right",
+      "speak_bat": "Instructed movement cue: SPEAK - \"Bat\"",
+      "right_ankle_up": "Instructed movement cue: RIGHT ANKLE - Up",
+      "left_arm_raise_left": "Instructed movement cue: LEFT ARM - Raise Left",
+      "left_hand_open": "Instructed movement cue: LEFT HAND - Open",
+      "head_turn_left": "Instructed movement cue: HEAD - Turn Left",
+      "nose_wrinkle": "Instructed movement cue: NOSE - Wrinkle",
+      "left_toes_curl": "Instructed movement cue: LEFT TOES - Curl",
+      "right_toes_curl": "Instructed movement cue: RIGHT TOES - Curl",
+      "right_arm_raise_right": "Instructed movement cue: RIGHT ARM - Raise Right",
+      "right_ankle_right": "Instructed movement cue: RIGHT ANKLE - Right",
+      "speak_cat": "Instructed movement cue: SPEAK - \"Cat\"",
+      "right_toes_open": "Instructed movement cue: RIGHT TOES - Open",
+      "right_leg_raise_right": "Instructed movement cue: RIGHT LEG - Raise Right",
+      "mouth_open": "Instructed movement cue: MOUTH - Open",
+      "left_hand_close": "Instructed movement cue: LEFT HAND - Close",
+      "eyes_look_down": "Instructed movement cue: EYES - Look Down",
+      "eyes_look_up": "Instructed movement cue: EYES - Look Up",
+      "hum_hi": "Instructed movement cue: HUM - Hi",
+      "hum_low": "Instructed movement cue: HUM - Low"
+    }
+  },
+  "go_cue_onset": {
+    "Description": "Go-cue transition timestamp (delay -> move)",
+    "Units": "s"
+  },
+  "cue_label": {
+    "Description": "Original movement condition string from cueList"
+  },
+  "block_num": {
+    "Description": "Recording block number"
+  }
+}

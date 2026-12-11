@@ -1,0 +1,64 @@
+{
+  "Name": "Data from: A mosaic of whole-body representations on the human precentral gyrus",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "BrainGate2 Whole-Body Mosaic Processing Pipeline (Deo et al., 2026)",
+      "Description": "20 ms binned threshold crossings and sorted single-unit spike counts (50 Hz) as released in Dryad doi:10.5061/dryad.mpg4f4rg5."
+    },
+    {
+      "Name": "NEMAR BIDS-iEEG Converter",
+      "Version": "1.0.0"
+    }
+  ],
+  "License": "CC0-1.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Deo, Darrel",
+    "Okorokova, Elizaveta",
+    "Pritchard, Anna",
+    "Hahn, Nick",
+    "Card, Nicholas",
+    "Nason-Tomaszewski, Samuel",
+    "Jude, Justin",
+    "Hosman, Thomas",
+    "Choi, Eun Young",
+    "Qiu, Deqiang",
+    "Meng, Yuguang",
+    "Wairagkar, Maitreyee",
+    "Nicolas, Claire",
+    "Kamdar, Foram",
+    "Iacobacci, Carrina",
+    "Acosta, Alexander",
+    "Hochberg, Leigh",
+    "Cash, Sydney",
+    "Williams, Ziv",
+    "Rubin, Daniel",
+    "Brandman, David",
+    "Stavisky, Sergey",
+    "AuYong, Nicholas",
+    "Pandarinath, Chethan",
+    "Downey, John",
+    "Bensmaia, Sliman",
+    "Henderson, Jaimie",
+    "Willett, Francis"
+  ],
+  "EthicsApprovals": [
+    "This pilot clinical trial was approved under an Investigational Device Exemption (IDE) by the US Food and Drug Administration (FDA; Investigational Device Exemption #G090003). Permission was also granted by the Stanford University Institutional Review Board (IRB; protocol #20804), the Mass General Brigham IRB (protocol #2009P000505), the University of California, Davis IRB (protocol #1843264), the Emory University IRB (protocol #00003070) and the Providence VA Healthcare IRB."
+  ],
+  "ReferencesAndLinks": [
+    "https://datadryad.org/dataset/doi:10.5061/dryad.mpg4f4rg5",
+    "https://doi.org/10.1038/s41586-026-10653-x",
+    "https://doi.org/10.1101/2024.09.14.613041",
+    "https://github.com/d-r-deo/pcg-mosaic"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.mpg4f4rg5",
+      "DOI": "10.5061/dryad.mpg4f4rg5",
+      "Version": "5"
+    }
+  ],
+  "HowToAcknowledge": "Please cite Deo et al. (2026), Nature (doi:10.1038/s41586-026-10653-x) and Dryad doi:10.5061/dryad.mpg4f4rg5."
+}
