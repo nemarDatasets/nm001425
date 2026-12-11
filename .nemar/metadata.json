@@ -1,0 +1,167 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Deo, Darrel": {
+      "orcid": "0000-0002-1929-8383",
+      "affiliations": [
+        {
+          "name": "Stanford University",
+          "identifier": "https://ror.org/00f54p054",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Okorokova, Elizaveta": {
+      "orcid": "0000-0002-2719-2706"
+    },
+    "Pritchard, Anna": {
+      "orcid": "0000-0003-2945-2927"
+    },
+    "Hahn, Nick": {
+      "orcid": "0009-0004-1663-2018"
+    },
+    "Card, Nicholas": {
+      "orcid": "0000-0002-6858-268X"
+    },
+    "Nason-Tomaszewski, Samuel": {
+      "orcid": "0000-0002-7127-0986"
+    },
+    "Jude, Justin": {},
+    "Hosman, Thomas": {
+      "orcid": "0000-0003-4945-3708"
+    },
+    "Choi, Eun Young": {
+      "orcid": "0000-0003-3226-1486"
+    },
+    "Qiu, Deqiang": {
+      "orcid": "0000-0001-8375-1755"
+    },
+    "Meng, Yuguang": {
+      "orcid": "0000-0002-6734-8779"
+    },
+    "Wairagkar, Maitreyee": {
+      "orcid": "0000-0002-9546-2843"
+    },
+    "Nicolas, Claire": {
+      "orcid": "0000-0002-7761-3943"
+    },
+    "Kamdar, Foram": {
+      "orcid": "0009-0000-2734-3247"
+    },
+    "Iacobacci, Carrina": {
+      "orcid": "0000-0003-1690-6272"
+    },
+    "Acosta, Alexander": {
+      "orcid": "0009-0007-0352-8029"
+    },
+    "Hochberg, Leigh": {
+      "orcid": "0000-0003-0261-2273"
+    },
+    "Cash, Sydney": {
+      "orcid": "0000-0002-4557-6391"
+    },
+    "Williams, Ziv": {
+      "orcid": "0000-0002-0017-0048"
+    },
+    "Rubin, Daniel": {
+      "orcid": "0000-0001-6982-9587"
+    },
+    "Brandman, David": {
+      "orcid": "0000-0003-3224-7019"
+    },
+    "Stavisky, Sergey": {
+      "orcid": "0000-0002-5238-0573"
+    },
+    "AuYong, Nicholas": {
+      "orcid": "0000-0002-7898-7832"
+    },
+    "Pandarinath, Chethan": {
+      "orcid": "0000-0003-1241-1432"
+    },
+    "Downey, John": {
+      "orcid": "0000-0002-2992-2848"
+    },
+    "Bensmaia, Sliman": {
+      "orcid": "0000-0003-4039-9135"
+    },
+    "Henderson, Jaimie": {
+      "orcid": "0000-0002-3276-2267"
+    },
+    "Willett, Francis": {
+      "orcid": "0000-0002-2652-8511"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.mpg4f4rg5",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41586-026-10653-x",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2024.09.14.613041",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001425",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001425",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Data from: A mosaic of whole-body representations on the human precentral gyrus",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "1.48 GB (15 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This BIDS iEEG derivative dataset contains intracortical neural recordings from six participants in the BrainGate2 pilot clinical trial (NCT00912041). Recordings are 20 ms binned threshold crossings and sorted single-unit features at 50 Hz, collected while participants performed an instructed-delay task of attempted whole-body movements spanning the face, head, upper limbs, lower limbs and speech/vocal tract. The data support analysis of mosaic whole-body representations on the human precentral gyrus.",
+  "methods_description": "Participants performed an instructed-delay attempted movement task (face, head, upper limb, lower limb, speech). Threshold crossings were binned at 20 ms, and sorted single-unit spike counts were provided at 50 Hz. The original Dryad .mat files were converted to BrainVision-format iEEG recordings with movement cue events in events.tsv files.",
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "precentral gyrus"
+    },
+    {
+      "term": "somatotopy"
+    },
+    {
+      "term": "attempted movement"
+    },
+    {
+      "term": "iEEG"
+    }
+  ],
+  "source_hash": "0f6b4656095c369c7040ceb284714e556967c1917856ca94d050270ac016a38b"
+}
