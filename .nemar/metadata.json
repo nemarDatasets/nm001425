@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data from: A mosaic of whole-body representations on the human precentral gyrus",
+  "description": "Intracortical neural recordings (20 ms binned threshold crossings and sorted single-unit features at 50 Hz) from six participants in the BrainGate2 pilot clinical trial. Participants performed an instructed-delay task of attempted whole-body movements spanning the face, head, upper limbs, lower limbs and speech/vocal tract. The data are a BIDS iEEG derivative of the Dryad release accompanying a study of whole-body representations on the human precentral gyrus.",
+  "methods_description": "Participants performed an instructed-delay attempted movement task across multiple body parts while neural activity was recorded with intracortical arrays. Threshold crossings were binned at 20 ms and sorted single-unit spike counts were provided at 50 Hz. The Dryad .mat files were converted to BrainVision iEEG recordings with instructed movement cue events in events.tsv files.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Deo, Darrel": {
       "orcid": "0000-0002-1929-8383",
@@ -92,6 +97,29 @@
       "orcid": "0000-0002-2652-8511"
     }
   },
+  "keywords": [
+    {
+      "term": "intracortical recording"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "motor cortex"
+    },
+    {
+      "term": "precentral gyrus"
+    },
+    {
+      "term": "somatotopy"
+    },
+    {
+      "term": "attempted movement"
+    },
+    {
+      "term": "spiking activity"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.mpg4f4rg5",
@@ -119,49 +147,23 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Data from: A mosaic of whole-body representations on the human precentral gyrus",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "1.48 GB (15 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "This BIDS iEEG derivative dataset contains intracortical neural recordings from six participants in the BrainGate2 pilot clinical trial (NCT00912041). Recordings are 20 ms binned threshold crossings and sorted single-unit features at 50 Hz, collected while participants performed an instructed-delay task of attempted whole-body movements spanning the face, head, upper limbs, lower limbs and speech/vocal tract. The data support analysis of mosaic whole-body representations on the human precentral gyrus.",
-  "methods_description": "Participants performed an instructed-delay attempted movement task (face, head, upper limb, lower limb, speech). Threshold crossings were binned at 20 ms, and sorted single-unit spike counts were provided at 50 Hz. The original Dryad .mat files were converted to BrainVision-format iEEG recordings with movement cue events in events.tsv files.",
-  "keywords": [
-    {
-      "term": "intracortical recording"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "motor cortex"
-    },
-    {
-      "term": "precentral gyrus"
-    },
-    {
-      "term": "somatotopy"
-    },
-    {
-      "term": "attempted movement"
-    },
-    {
-      "term": "iEEG"
-    }
-  ],
-  "source_hash": "0f6b4656095c369c7040ceb284714e556967c1917856ca94d050270ac016a38b"
+  "source_hash": "6ec6d51cef07566af341cfd830c280fac9bba474c0449e9e67d538f09ea6ec24"
 }
